@@ -1,0 +1,24 @@
+# Executáveis compilados
+questao1
+questao2
+questao3
+questao4
+questao5
+questao6
+questao7
+questao8
+questao9
+questao10
+
+# Object files
+*.o
+*.obj
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
